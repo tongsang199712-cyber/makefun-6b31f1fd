@@ -10,6 +10,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # One line, one breath: setup in January, punchline at the trash bin.
     text = ENTRY + "\n"
     try:
         os.makedirs("/output", exist_ok=True)
